@@ -27,3 +27,8 @@ Suíte de testes automatizados End-to-End desenvolvida com **Playwright** e **Ja
 1. Instale as dependências:
    ```bash
    npm install
+   ```
+2. Execute os testes:
+   ```bash
+   npx playwright test
+   ```
