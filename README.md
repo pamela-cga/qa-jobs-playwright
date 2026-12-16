@@ -1,4 +1,4 @@
-# Automação de Testes E2E — QA Jobs
+# Automação de Testes E2E - QA Jobs
 
 Suíte de testes automatizados End-to-End desenvolvida com **Playwright** e **JavaScript** para validar os fluxos críticos e regras de acesso da plataforma em produção [QA Jobs](https://qajobs.com.br/).
 
